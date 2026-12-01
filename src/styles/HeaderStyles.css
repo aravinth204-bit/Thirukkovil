@@ -1,0 +1,42 @@
+/*colors */
+:root{
+  --PrimaryColor:hsl(26,93%,50%);
+  --HoverColor:hsl(26,90%,42%);
+}
+
+.navigation-menu {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.navigation-menu li {
+  margin: 0px 20px;
+}
+.navigation-menu li a {
+  text-decoration: none;
+  color: white;
+}
+.active {
+  color: rgba(255, 137, 3, 0.842) !important;
+  font-weight: bold !important;
+}
+.menu-open button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  color: white;
+  padding: 8px; /* Add some padding to the button */
+}
+/* mobile view */
+.mobile-navigation {
+  list-style: none;
+}
+.mobile-navigation li {
+  margin-top: 20px;
+}
+.mobile-navigation li a {
+  text-decoration: none;
+  font-size: 1.4rem;
+  color: black;
+}

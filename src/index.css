@@ -1,0 +1,26 @@
+:root {
+  --bg-ivory: #FAF7F2;
+  --primary-maroon: #7A1C24;
+  --accent-gold: #D4AF37;
+  --text-dark: #2B1B17;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: var(--bg-ivory);
+  color: var(--text-dark);
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: "Playfair Display", serif;
+}

@@ -1,0 +1,123 @@
+.home {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: left;
+  flex-direction: column;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.headerContainer {
+  width: auto;
+  margin-left: 30px;
+}
+
+.home .headerContainer h1 {
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 70px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  color: black;
+}
+
+.home .headerContainer p {
+  margin-top: 15px;
+  padding: 10px;
+  padding-left: 300px;
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+  color: white;
+}
+
+.headerContainer button {
+  background-color: rgb(247, 117, 11);
+  margin-left: 550px;
+  justify-content: center;
+  margin-top: 10px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  height: 50px;
+  width: 160px;
+  text-decoration:solid;
+  color: black;
+  font-size: 15px;
+}
+
+.headerContainer button:hover {
+  background-color: #eda205;
+  cursor: pointer;
+  transition: 0.3s ease-in;
+}
+
+
+/* mobile view  */
+
+@media only screen and (max-width: 600px) {
+  .home {
+    justify-content: center;
+    align-items: center;
+  }
+  .headerContainer {
+    margin-left: 0;
+    border-radius: 10px;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #121619;
+    color: white;
+  }
+  .home .headerContainer h1 {
+    font-size: 40px;
+    height: 30px;
+    margin: 30px 0px;
+    color: white;
+  }
+  .home .headerContainer p {
+    font-size: 30px;
+    color: white;
+  }
+  .headerContainer button {
+    background-color: white;
+    color: #121619;
+    margin-bottom: 30px;
+  }
+}
+
+/* CSS for the banner */
+.banner {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  max-height: 300px; /* Adjust the height as needed */
+  background-image: url('https://images.pexels.com/photos/7599590/pexels-photo-7599590.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+  background-size: cover;
+}
+
+/* CSS for the animated image (Paper) */
+.animated-image {
+  position: absolute;
+  width: 100px; /* Adjust the initial width as needed */
+  height: 100px; /* Adjust the initial height as needed */
+  background-image: url('https://images.pexels.com/photos/7599590/pexels-photo-7599590.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+  background-size: cover;
+  transition: transform 1s ease-in-out;
+  animation: moveImage 5s linear infinite;
+}
+
+/* Keyframes for moving the image */
+@keyframes moveImage {
+  0%, 100% {
+    transform: translateX(0); /* Start and end position */
+  }
+  50% {
+    transform: translateX(200px); /* Midway position, adjust the distance */
+  }
+}
+
